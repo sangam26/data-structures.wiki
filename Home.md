@@ -10,11 +10,11 @@ First Search.
 * **Software engineering:** Object Oriented Programming, Version Control, Unit Testing. 
 
 ## Time to up your game 
-* algorithms: various Graphs algorithms, Heap sort, Topological sort, algorithms strategies (greedy algorithm, divide and conquer, dynamic programming). 
-* hardware: basics of computer organisation and operating systems. 
-* Programming paradigms: Imperative, Object Oriented Programming, Functional Programming. 
+* **algorithms:** various Graphs algorithms, Heap sort, Topological sort, algorithms strategies (greedy algorithm, divide and conquer, dynamic programming). 
+* **hardware:** basics of computer organisation and operating systems. 
+* **Programming paradigms:** Imperative, Object Oriented Programming, Functional Programming. 
 
 ## Now you're talking! 
-* The juicy stuff: networks flows, data flows, distributed systems, NP-completeness, Cryptography, Artificial Intelligence (and many more!)
+* **The juicy stuff:** networks flows, data flows, distributed systems, NP-completeness, Cryptography, Artificial Intelligence (and many more!)
  
 
