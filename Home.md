@@ -4,17 +4,18 @@ These pages are meant for reference to current student in Computer Science and f
 
 # Topics that will be covered 
 ## what every programmer should know well -the bare minimum 
-* **Data structures:** Arrays, LinkedList, Stacks, Queues, ArrayList, rooted Trees, Binary Trees, Priority Queue, Heaps, Maps, Hash table, Graphs. 
-* **Algorithms:** Bubble sort, Selection sort, Insertion sort, Quick sort, Recursion, Depth First Search, Breadth 
-First Search. 
-* **Software engineering:** Object Oriented Programming, Version Control, Unit Testing. 
+* **strings and numbers:** manipulation of characters, strings, and numbers in programming. 
+* **Data structures:**: arrays, linked list, Stacks, Queues, array list, rooted trees, binary trees, priority queue, heaps, maps, hash table, graphs. 
+* **Algorithms:** bubble sort, selection sort, insertion sort, quick sort, recursion, depth first search, breadth 
+first search. 
+* **Software engineering:** object oriented programming, version control, unit testing. 
 
 ## Time to up your game 
-* **algorithms:** various Graphs algorithms, Heap sort, Topological sort, algorithms strategies (greedy algorithm, divide and conquer, dynamic programming). 
+* **algorithms:** various graphs algorithms, heap sort, topological sort, algorithms strategies (greedy algorithm, divide and conquer, dynamic programming). 
 * **hardware:** basics of computer organisation and operating systems. 
-* **Programming paradigms:** Imperative, Object Oriented Programming, Functional Programming. 
+* **Programming paradigms:** imperative, object oriented programming, functional Programming. 
 
 ## Now you're talking! 
-* **The juicy stuff:** networks flows, data flows, distributed systems, NP-completeness, Cryptography, Artificial Intelligence (and many more!)
+* **The juicy stuff:** networks flows, data flows, distributed systems, NP-completeness, cryptography, artificial intelligence (and many more!)
  
 
