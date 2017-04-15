@@ -4,7 +4,7 @@ These pages are meant for reference to current student in Computer Science and f
 
 # Topics that will be covered 
 ## what every programmer should know well -the bare minimum 
-* **strings and numbers:** manipulation of characters, strings, and numbers in programming. 
+* **Strings and Numbers:** manipulation of characters, strings, and numbers in programming. 
 * **Data structures:**: arrays, linked list, Stacks, Queues, array list, rooted trees, binary trees, priority queue, heaps, maps, hash table, graphs. 
 * **Algorithms:** bubble sort, selection sort, insertion sort, quick sort, recursion, depth first search, breadth 
 first search. 
