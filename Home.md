@@ -7,7 +7,7 @@ Slowly but surely, intermediate to advanced topic will be covered such as networ
 ## what every programmer should know well -the bare minimum 
 * **Strings and Numbers:** manipulation of characters, strings, and numbers in programming. 
 * **Data structures:** arrays, linked list, stacks, queues, array list, rooted trees, binary trees, priority queue, heaps, maps, hash table, graphs. 
-* **Algorithms:** bubble sort, selection sort, insertion sort, quick sort, recursion, depth first search, breadth 
+* **Algorithms:** bubble sort, selection sort, binary search, insertion sort, quick sort, recursion, depth first search, breadth 
 first search. 
 * **Software engineering:** object oriented programming, version control, unit testing. 
 
